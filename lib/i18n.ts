@@ -1,0 +1,313 @@
+export type Lang = "en" | "fr";
+
+export const translations = {
+  en: {
+    nav: {
+      pricing: "Pricing",
+      cta: "Create Free →",
+      upgradePro: "Upgrade to Pro →",
+      backToEditor: "← Back to editor",
+    },
+    hero: {
+      h1a: "Professional email signatures",
+      h1b: "in under 60 seconds.",
+      subtitle:
+        "Pick a template, fill in your details, copy the HTML — done. Works with Gmail, Outlook, Apple Mail, and every other email client.",
+      cta: "Create My Signature",
+      ctaSub: "Free — no account required",
+    },
+    templates: {
+      h2: "Beautiful templates, ready to use",
+      sub: "Choose from professionally designed templates. Pro users unlock all styles.",
+      pro: "PRO",
+    },
+    features: {
+      h2: "Everything you need, nothing you don't",
+      items: [
+        {
+          title: "Instant preview",
+          desc: "See your signature update in real-time as you type.",
+        },
+        {
+          title: "Works everywhere",
+          desc: "Tested with Gmail, Outlook, Apple Mail, and 20+ other email clients.",
+        },
+        {
+          title: "One-click copy",
+          desc: "Copy your HTML with a single click and paste it directly into your email settings.",
+        },
+      ],
+    },
+    pricing: {
+      h2: "Simple pricing",
+      sub: "Start free. Upgrade when you need more.",
+      free: {
+        name: "Free",
+        period: "forever",
+        features: [
+          "1 template (Modern)",
+          "All form fields",
+          "HTML copy & export",
+          "Unlimited signatures",
+        ],
+        cta: "Get started free",
+      },
+      pro: {
+        name: "Pro",
+        period: "or €79/year",
+        badge: "POPULAR",
+        features: [
+          "All 4 templates",
+          "Custom colors",
+          "Social links",
+          "Website link",
+          "No SignaturePro branding",
+          "Priority support",
+        ],
+        cta: "Start Pro — €9/mo",
+      },
+    },
+    finalCta: {
+      h2: "Ready to look more professional?",
+      sub: "Create a signature you're proud to send.",
+      button: "Create My Signature — Free",
+    },
+    footer: {
+      privacy: "Privacy",
+      terms: "Terms",
+      contact: "Contact",
+    },
+    editor: {
+      title: "Signature Editor",
+      subtitle:
+        "Fill in your details on the left, preview on the right, then copy the HTML.",
+      templateLabel: "Template",
+      colorLabel: "Accent Color",
+      detailsLabel: "Your Details",
+      socialLabel: "Social Links",
+      unlockPro: "Unlock Pro — €9/mo",
+      previewTitle: "Live Preview",
+      previewBadge: "Updates as you type",
+      htmlTitle: "HTML Code",
+      download: "Download",
+      copyHtml: "Copy HTML",
+      copied: "Copied!",
+      howToTitle: "How to add to Gmail",
+      howToSteps: [
+        'Click "Copy HTML" above',
+        "Open Gmail → Settings → See all settings",
+        'Scroll to "Signature" → Create new',
+        "Switch to HTML mode and paste your signature",
+        "Save changes — done!",
+      ],
+      fields: {
+        name: { label: "Full Name", placeholder: "Sophie Martin" },
+        jobTitle: { label: "Job Title", placeholder: "Product Designer" },
+        company: { label: "Company", placeholder: "Studio Bright" },
+        email: { label: "Email", placeholder: "sophie@company.com" },
+        phone: { label: "Phone", placeholder: "+33 6 12 34 56 78" },
+        website: { label: "Website", placeholder: "https://company.com" },
+        linkedin: {
+          label: "LinkedIn URL",
+          placeholder: "https://linkedin.com/in/yourname",
+        },
+        twitter: {
+          label: "Twitter URL",
+          placeholder: "https://twitter.com/yourhandle",
+        },
+      },
+      emailMock: {
+        to: "To: client@example.com",
+        subject: "Re: Our meeting next week",
+        body: [
+          "Hi Sarah,",
+          "Looking forward to our call on Thursday. Talk soon!",
+          "Best regards,",
+        ],
+      },
+    },
+    checkout: {
+      title: "Upgrade to Pro",
+      subtitle: "Unlock all templates and premium features.",
+      monthly: "Monthly",
+      yearly: "Yearly",
+      save: "Save 27%",
+      billedAnnually: "billed annually",
+      perMonth: "per month",
+      features: [
+        "All 4 premium templates",
+        "Custom accent colors",
+        "Social media links",
+        "Website link",
+        "No SignaturePro branding",
+        "Priority email support",
+        "All future templates included",
+      ],
+      startPro: "Start Pro",
+      redirecting: "Redirecting to payment…",
+      secure: "Secure payment via Stripe · Cancel anytime",
+      questions: "Questions? Email us at",
+    },
+    success: {
+      title: "You're Pro now!",
+      desc: "Payment confirmed. All premium templates and features are now unlocked.",
+      cta: "Create my Pro signature",
+      receipt: "A receipt has been sent to your email. Questions? Contact",
+    },
+  },
+  fr: {
+    nav: {
+      pricing: "Tarifs",
+      cta: "Créer gratuitement →",
+      upgradePro: "Passer à Pro →",
+      backToEditor: "← Retour à l'éditeur",
+    },
+    hero: {
+      h1a: "Des signatures email professionnelles",
+      h1b: "en moins de 60 secondes.",
+      subtitle:
+        "Choisissez un modèle, renseignez vos informations, copiez le HTML — c'est tout. Compatible avec Gmail, Outlook, Apple Mail et tous les autres clients email.",
+      cta: "Créer ma signature",
+      ctaSub: "Gratuit — aucun compte requis",
+    },
+    templates: {
+      h2: "Des modèles élégants, prêts à l'emploi",
+      sub: "Choisissez parmi des modèles conçus par des professionnels. Les utilisateurs Pro débloquent tous les styles.",
+      pro: "PRO",
+    },
+    features: {
+      h2: "Tout ce qu'il vous faut, rien de superflu",
+      items: [
+        {
+          title: "Aperçu instantané",
+          desc: "Votre signature se met à jour en temps réel pendant que vous tapez.",
+        },
+        {
+          title: "Compatible partout",
+          desc: "Testé avec Gmail, Outlook, Apple Mail et plus de 20 autres clients email.",
+        },
+        {
+          title: "Copie en un clic",
+          desc: "Copiez votre code HTML en un clic et collez-le directement dans vos paramètres email.",
+        },
+      ],
+    },
+    pricing: {
+      h2: "Tarifs simples",
+      sub: "Commencez gratuitement. Passez à Pro quand vous en avez besoin.",
+      free: {
+        name: "Gratuit",
+        period: "pour toujours",
+        features: [
+          "1 modèle (Modern)",
+          "Tous les champs",
+          "Copie et export HTML",
+          "Signatures illimitées",
+        ],
+        cta: "Commencer gratuitement",
+      },
+      pro: {
+        name: "Pro",
+        period: "ou 79 €/an",
+        badge: "POPULAIRE",
+        features: [
+          "Les 4 modèles",
+          "Couleurs personnalisées",
+          "Liens réseaux sociaux",
+          "Lien vers votre site",
+          "Sans mention SignaturePro",
+          "Support prioritaire",
+        ],
+        cta: "Passer à Pro — 9 €/mois",
+      },
+    },
+    finalCta: {
+      h2: "Prêt à paraître plus professionnel ?",
+      sub: "Créez une signature dont vous serez fier.",
+      button: "Créer ma signature — Gratuit",
+    },
+    footer: {
+      privacy: "Confidentialité",
+      terms: "Conditions",
+      contact: "Contact",
+    },
+    editor: {
+      title: "Éditeur de signature",
+      subtitle:
+        "Renseignez vos informations à gauche, prévisualisez à droite, puis copiez le HTML.",
+      templateLabel: "Modèle",
+      colorLabel: "Couleur d'accentuation",
+      detailsLabel: "Vos informations",
+      socialLabel: "Réseaux sociaux",
+      unlockPro: "Passer à Pro — 9 €/mois",
+      previewTitle: "Aperçu en direct",
+      previewBadge: "Mis à jour en temps réel",
+      htmlTitle: "Code HTML",
+      download: "Télécharger",
+      copyHtml: "Copier le HTML",
+      copied: "Copié !",
+      howToTitle: "Comment l'ajouter à Gmail",
+      howToSteps: [
+        "Cliquez sur « Copier le HTML » ci-dessus",
+        "Ouvrez Gmail → Paramètres → Voir tous les paramètres",
+        "Faites défiler jusqu'à « Signature » → Créer",
+        "Passez en mode HTML et collez votre signature",
+        "Enregistrez les modifications — terminé !",
+      ],
+      fields: {
+        name: { label: "Nom complet", placeholder: "Sophie Martin" },
+        jobTitle: { label: "Poste", placeholder: "Designer produit" },
+        company: { label: "Entreprise", placeholder: "Studio Bright" },
+        email: { label: "Email", placeholder: "sophie@entreprise.com" },
+        phone: { label: "Téléphone", placeholder: "+33 6 12 34 56 78" },
+        website: { label: "Site web", placeholder: "https://entreprise.com" },
+        linkedin: {
+          label: "URL LinkedIn",
+          placeholder: "https://linkedin.com/in/votreprofil",
+        },
+        twitter: {
+          label: "URL Twitter",
+          placeholder: "https://twitter.com/votrecompte",
+        },
+      },
+      emailMock: {
+        to: "À : client@exemple.com",
+        subject: "Re : Notre réunion la semaine prochaine",
+        body: [
+          "Bonjour Sarah,",
+          "J'ai hâte de notre appel jeudi. À bientôt !",
+          "Cordialement,",
+        ],
+      },
+    },
+    checkout: {
+      title: "Passer à Pro",
+      subtitle: "Débloquez tous les modèles et fonctionnalités premium.",
+      monthly: "Mensuel",
+      yearly: "Annuel",
+      save: "Économisez 27 %",
+      billedAnnually: "facturé annuellement",
+      perMonth: "par mois",
+      features: [
+        "Les 4 modèles premium",
+        "Couleurs d'accentuation personnalisées",
+        "Liens réseaux sociaux",
+        "Lien vers votre site",
+        "Sans mention SignaturePro",
+        "Support email prioritaire",
+        "Tous les futurs modèles inclus",
+      ],
+      startPro: "Passer à Pro",
+      redirecting: "Redirection vers le paiement…",
+      secure: "Paiement sécurisé via Stripe · Annulation à tout moment",
+      questions: "Des questions ? Contactez-nous à",
+    },
+    success: {
+      title: "Vous êtes Pro !",
+      desc: "Paiement confirmé. Tous les modèles premium et fonctionnalités sont désormais débloqués.",
+      cta: "Créer ma signature Pro",
+      receipt:
+        "Un reçu a été envoyé à votre adresse email. Des questions ? Contactez",
+    },
+  },
+};
